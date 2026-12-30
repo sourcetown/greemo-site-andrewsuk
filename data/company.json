@@ -91,5 +91,6 @@
     }
   ],
   "contactIntro": "For general enquiries, or publishers and content owners wishing to talk about working with us, please email us and include an appropriate subject line so your email is directed to the correct person.",
-  "formAction": "/api/contact"
+  "formAction": "/api/contact",
+  "turnstileSiteKey": ""
 }

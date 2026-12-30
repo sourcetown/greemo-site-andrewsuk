@@ -6,9 +6,9 @@
         <Rich as="div" class="eyebrow" field="milestonesTitle" :value="d.milestonesTitle || 'Milestones'" :text-style="d.textStyle" placeholder="Milestones" />
         <div style="margin-top:30px">
           <div v-for="(m, i) in d.milestones || []" :key="m.title" class="tl">
-            <span class="when"><Rich as="span" :field="`milestones.${i}.when`" :value="m.when" placeholder="Dates" /><Ph v-if="!m.when && !editing">Dates</Ph></span>
+            <span class="when"><Rich as="span" :field="`milestones.${i}.when`" :value="m.when" placeholder="Dates" /><Ph v-if="!m.when && editing">Dates</Ph></span>
             <b><Rich as="span" :field="`milestones.${i}.title`" :value="m.title" :text-style="d.textStyle" /></b>
-            <p><Rich as="span" :field="`milestones.${i}.text`" :value="m.text" :text-style="d.textStyle" /> <Ph v-if="!m.when && !editing">Years from Jan</Ph></p>
+            <p><Rich as="span" :field="`milestones.${i}.text`" :value="m.text" :text-style="d.textStyle" /><Ph v-if="!m.when && editing"> Years from Jan</Ph></p>
           </div>
         </div>
       </div>

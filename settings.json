@@ -3,8 +3,8 @@
   "description": "AUK is the UK’s leading global independent eBook and physical book publisher and distributor",
   "keywords": [],
   "author": "",
-  "domain": "andrewsuk.greemo.app",
-  "siteUrl": "https://andrewsuk.greemo.app",
+  "domain": "andrewsuk.com",
+  "siteUrl": "https://andrewsuk.com",
   "favicon": "/media/favicons/favicon-32x32.png",
   "favicons": {
     "svg": "",
@@ -66,7 +66,7 @@
     },
     "domains": {
       "test": "staging-andrewsuk.greemo.app",
-      "live": "andrewsuk.greemo.app",
+      "live": "andrewsuk.com",
       "username": "preview",
       "password": "VVoVPISW-WyH5SUOu-TTNdu3es-RGqgmKGC"
     },

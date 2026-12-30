@@ -1,0 +1,11 @@
+name = "andrewsuk-site"
+main = "andrewsuk-site.js"
+compatibility_date = "2026-10-01"
+workers_dev = false
+
+[vars]
+ORIGIN = "https://greemo-andrewsuk.s3.eu-west-2.amazonaws.com"
+TURNSTILE_HOSTNAMES = "andrewsuk.com,www.andrewsuk.com"
+CONTACT_TO = "info@andrewsuk.com"
+CONTACT_FROM = "Andrews UK website <auth@greemo.app>"
+SES_REGION = "eu-west-2"
