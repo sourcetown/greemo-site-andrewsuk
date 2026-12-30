@@ -7,5 +7,5 @@ workers_dev = false
 ORIGIN = "https://greemo-andrewsuk.s3.eu-west-2.amazonaws.com"
 TURNSTILE_HOSTNAMES = "andrewsuk.com,www.andrewsuk.com"
 CONTACT_TO = "info@andrewsuk.com"
-CONTACT_FROM = "Andrews UK website <auth@greemo.app>"
+CONTACT_FROM = "Andrews UK website <notify@andrewsuk.com>"
 SES_REGION = "eu-west-2"

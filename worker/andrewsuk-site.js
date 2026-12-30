@@ -13,7 +13,7 @@
  *   ORIGIN               https://greemo-andrewsuk.s3.eu-west-2.amazonaws.com
  *   TURNSTILE_HOSTNAMES  andrewsuk.com,www.andrewsuk.com
  *   CONTACT_TO           info@andrewsuk.com
- *   CONTACT_FROM         verified SES sender, e.g. "Andrews UK website <auth@greemo.app>"
+ *   CONTACT_FROM         verified SES sender, e.g. "Andrews UK website <notify@andrewsuk.com>"
  *   SES_REGION           eu-west-2
  * Secrets:
  *   TURNSTILE_SECRET, AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY (SES send-only key)

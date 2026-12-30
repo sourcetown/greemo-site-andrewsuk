@@ -43,7 +43,7 @@ const baseEnv = {
   TURNSTILE_SECRET: 'test-secret',
   TURNSTILE_HOSTNAMES: 'andrewsuk.com,www.andrewsuk.com',
   CONTACT_TO: 'info@andrewsuk.com',
-  CONTACT_FROM: 'Andrews UK website <auth@greemo.app>',
+  CONTACT_FROM: 'Andrews UK website <notify@andrewsuk.com>',
   SES_REGION: 'eu-west-2',
   AWS_ACCESS_KEY_ID: 'AKIDEXAMPLE',
   AWS_SECRET_ACCESS_KEY: 'test-secret-key',
