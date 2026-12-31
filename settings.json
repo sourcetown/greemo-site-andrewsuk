@@ -75,6 +75,10 @@
     },
     "dataApi": {
       "publicBase": ""
+    },
+    "publish": {
+      "target": "deploy",
+      "at": "2026-12-30T13:21:15.000Z"
     }
   },
   "media": {
