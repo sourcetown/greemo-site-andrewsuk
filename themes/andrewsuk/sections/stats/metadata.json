@@ -14,8 +14,16 @@
       "canLinkDataset": true,
       "component": "stat",
       "fields": [
-        { "name": "value", "type": "string", "label": "Value" },
-        { "name": "label", "type": "string", "label": "Label" }
+        {
+          "name": "value",
+          "type": "string",
+          "label": "Value"
+        },
+        {
+          "name": "label",
+          "type": "string",
+          "label": "Label"
+        }
       ]
     },
     {

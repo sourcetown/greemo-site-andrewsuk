@@ -9,7 +9,7 @@
     {
       "key": "oak",
       "name": "Oak Tree Books",
-      "logo": "/media/imprints/oak-tree-books.png",
+      "logo": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/imprints/oak-tree-books.png",
       "showInStrip": true
     }
   ]

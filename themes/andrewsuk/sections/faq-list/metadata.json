@@ -14,9 +14,21 @@
       "canLinkDataset": true,
       "component": "faq",
       "fields": [
-        { "name": "category", "type": "string", "label": "Category" },
-        { "name": "question", "type": "string", "label": "Question" },
-        { "name": "answer", "type": "long", "label": "Answer" }
+        {
+          "name": "category",
+          "type": "string",
+          "label": "Category"
+        },
+        {
+          "name": "question",
+          "type": "string",
+          "label": "Question"
+        },
+        {
+          "name": "answer",
+          "type": "long",
+          "label": "Answer"
+        }
       ]
     },
     {

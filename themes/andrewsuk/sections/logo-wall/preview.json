@@ -7,7 +7,7 @@
     {
       "key": "amazon",
       "name": "Amazon",
-      "logo": "/media/partners/amazon.jpg",
+      "logo": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/amazon.jpg",
       "featured": true
     }
   ],

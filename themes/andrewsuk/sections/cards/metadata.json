@@ -38,9 +38,21 @@
       "canLinkDataset": true,
       "component": "card",
       "fields": [
-        { "name": "initial", "type": "string", "label": "Initial" },
-        { "name": "title", "type": "string", "label": "Title" },
-        { "name": "text", "type": "long", "label": "Text" }
+        {
+          "name": "initial",
+          "type": "string",
+          "label": "Initial"
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "label": "Title"
+        },
+        {
+          "name": "text",
+          "type": "long",
+          "label": "Text"
+        }
       ]
     },
     {

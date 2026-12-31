@@ -45,9 +45,21 @@
       "canLinkDataset": true,
       "component": "testimonial",
       "fields": [
-        { "name": "quote", "type": "long", "label": "Quote" },
-        { "name": "name", "type": "string", "label": "Name" },
-        { "name": "role", "type": "string", "label": "Role" }
+        {
+          "name": "quote",
+          "type": "long",
+          "label": "Quote"
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "label": "Name"
+        },
+        {
+          "name": "role",
+          "type": "string",
+          "label": "Role"
+        }
       ]
     },
     {

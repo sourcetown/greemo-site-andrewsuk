@@ -14,8 +14,16 @@
       "canLinkDataset": true,
       "component": "card",
       "fields": [
-        { "name": "title", "type": "string", "label": "Title" },
-        { "name": "text", "type": "long", "label": "Text" }
+        {
+          "name": "title",
+          "type": "string",
+          "label": "Title"
+        },
+        {
+          "name": "text",
+          "type": "long",
+          "label": "Text"
+        }
       ]
     },
     {

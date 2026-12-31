@@ -15,9 +15,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/png",
-      "url": "/media/brands/smart-magazine-company.png",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/brands/smart-magazine-company.png",
       "localPath": "sites/andrewsuk/media/brands/smart-magazine-company.png",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "2f71ce50-5161-43f9-97ed-868f852df544",
@@ -27,9 +27,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/png",
-      "url": "/media/brands/imagine-software.png",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/brands/imagine-software.png",
       "localPath": "sites/andrewsuk/media/brands/imagine-software.png",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "b0e0bd96-0890-4628-9601-534c22e5c7b9",
@@ -39,9 +39,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/png",
-      "url": "/media/brands/auk-studios.png",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/brands/auk-studios.png",
       "localPath": "sites/andrewsuk/media/brands/auk-studios.png",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "bdfe73f2-b371-4cc5-b579-cc97723a3e12",
@@ -51,9 +51,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/png",
-      "url": "/media/brands/pixel-games-uk.png",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/brands/pixel-games-uk.png",
       "localPath": "sites/andrewsuk/media/brands/pixel-games-uk.png",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "f22abdf8-9817-4716-ad85-844c531d35c2",
@@ -63,9 +63,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/png",
-      "url": "/media/imprints/chinbeard-books.png",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/imprints/chinbeard-books.png",
       "localPath": "sites/andrewsuk/media/imprints/chinbeard-books.png",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "29dcfe69-f11a-46f5-a235-0ce5395971eb",
@@ -75,9 +75,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/png",
-      "url": "/media/imprints/rejoice-publications.png",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/imprints/rejoice-publications.png",
       "localPath": "sites/andrewsuk/media/imprints/rejoice-publications.png",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "636ce16f-5f22-47cb-ac2b-68aa523a7bd3",
@@ -87,9 +87,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/png",
-      "url": "/media/imprints/tiny-tree.png",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/imprints/tiny-tree.png",
       "localPath": "sites/andrewsuk/media/imprints/tiny-tree.png",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "9e0a108a-8daf-49e2-8c9a-bddb32ad1897",
@@ -99,9 +99,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/png",
-      "url": "/media/imprints/acorn-books.png",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/imprints/acorn-books.png",
       "localPath": "sites/andrewsuk/media/imprints/acorn-books.png",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "f0c03ec2-a02c-4fc0-8dcb-30949c3330df",
@@ -111,9 +111,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/png",
-      "url": "/media/imprints/arthur-h-stockwell.png",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/imprints/arthur-h-stockwell.png",
       "localPath": "sites/andrewsuk/media/imprints/arthur-h-stockwell.png",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "1dd03552-5e41-4f13-9ad2-3a4673e8b8d5",
@@ -123,9 +123,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/png",
-      "url": "/media/imprints/matthew-james-publishing.png",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/imprints/matthew-james-publishing.png",
       "localPath": "sites/andrewsuk/media/imprints/matthew-james-publishing.png",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "a5ddf70a-a5af-4807-af0f-6a23f579e5a5",
@@ -135,9 +135,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/png",
-      "url": "/media/imprints/love-stories.png",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/imprints/love-stories.png",
       "localPath": "sites/andrewsuk/media/imprints/love-stories.png",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "7cc16047-ce68-465c-b71e-9d0be77c1c06",
@@ -147,9 +147,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/png",
-      "url": "/media/imprints/oak-tree-books.png",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/imprints/oak-tree-books.png",
       "localPath": "sites/andrewsuk/media/imprints/oak-tree-books.png",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "dad5b1ad-3e78-4721-be89-0ea7041f8343",
@@ -159,9 +159,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/png",
-      "url": "/media/imprints/house-of-erotica.png",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/imprints/house-of-erotica.png",
       "localPath": "sites/andrewsuk/media/imprints/house-of-erotica.png",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "9bb58ebb-0146-4736-99cd-27e9ca27c681",
@@ -171,9 +171,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/partners/castify.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/castify.jpg",
       "localPath": "sites/andrewsuk/media/partners/castify.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "e30aee85-da35-4e19-9abc-6dae00e969b3",
@@ -183,9 +183,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/partners/readly.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/readly.jpg",
       "localPath": "sites/andrewsuk/media/partners/readly.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "7c3512b9-1ca4-45e5-884a-a1e8342fcac8",
@@ -195,9 +195,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/partners/sainsburys.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/sainsburys.jpg",
       "localPath": "sites/andrewsuk/media/partners/sainsburys.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "3675f56e-626a-4860-ae0c-da68a92a6e81",
@@ -207,9 +207,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/partners/spotify.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/spotify.jpg",
       "localPath": "sites/andrewsuk/media/partners/spotify.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "ad074114-d357-48c0-be86-572a9a72ba8d",
@@ -219,9 +219,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/partners/baker-and-taylor.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/baker-and-taylor.jpg",
       "localPath": "sites/andrewsuk/media/partners/baker-and-taylor.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "c95bd359-aa50-4f60-bf83-80bfefb2e1d9",
@@ -231,9 +231,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/partners/barnes-and-noble.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/barnes-and-noble.jpg",
       "localPath": "sites/andrewsuk/media/partners/barnes-and-noble.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "a6c6bcd1-3b56-46f0-ab63-dda6c6c52091",
@@ -243,9 +243,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/partners/libro-fm.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/libro-fm.jpg",
       "localPath": "sites/andrewsuk/media/partners/libro-fm.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "112f4131-e398-4527-b387-b11a59a90792",
@@ -255,9 +255,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/partners/ingram.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/ingram.jpg",
       "localPath": "sites/andrewsuk/media/partners/ingram.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "089005a9-2881-4519-9ec7-b98c9d9282ef",
@@ -267,9 +267,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/partners/google-play.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/google-play.jpg",
       "localPath": "sites/andrewsuk/media/partners/google-play.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "13487eb3-55e0-4f2e-8f2e-b758ebd467a1",
@@ -279,9 +279,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/partners/axiell.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/axiell.jpg",
       "localPath": "sites/andrewsuk/media/partners/axiell.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "b39b54f3-d03c-4339-9208-0f77e10949a1",
@@ -291,9 +291,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/partners/audiobooks-nz.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/audiobooks-nz.jpg",
       "localPath": "sites/andrewsuk/media/partners/audiobooks-nz.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "2437db55-3de0-4f52-a4e5-047edf2080a3",
@@ -303,9 +303,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/partners/nintendo.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/nintendo.jpg",
       "localPath": "sites/andrewsuk/media/partners/nintendo.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "cf25ebe3-38b8-4f9a-b065-13de89c6fdb2",
@@ -315,9 +315,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/partners/audible.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/audible.jpg",
       "localPath": "sites/andrewsuk/media/partners/audible.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "cd719745-87c5-46a8-a2c3-2eb504a1ca66",
@@ -327,9 +327,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/partners/overdrive.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/overdrive.jpg",
       "localPath": "sites/andrewsuk/media/partners/overdrive.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "3352c685-aae2-4c51-8912-23c6ce36f57b",
@@ -339,9 +339,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/partners/gardners.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/gardners.jpg",
       "localPath": "sites/andrewsuk/media/partners/gardners.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "5bb22f05-cd36-4ccf-96b9-a4821f2c832b",
@@ -351,9 +351,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/partners/estories.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/estories.jpg",
       "localPath": "sites/andrewsuk/media/partners/estories.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "827466e3-54f8-42e6-a502-dfacb81beca0",
@@ -363,9 +363,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/png",
-      "url": "/media/partners/microsoft.png",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/microsoft.png",
       "localPath": "sites/andrewsuk/media/partners/microsoft.png",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "69fd37d8-c17d-4d7a-a1c5-5e0e61b29ac6",
@@ -375,9 +375,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/partners/ibookstore.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/ibookstore.jpg",
       "localPath": "sites/andrewsuk/media/partners/ibookstore.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "feea953a-8886-40ef-bf2a-9219535be12a",
@@ -387,9 +387,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/partners/steam.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/steam.jpg",
       "localPath": "sites/andrewsuk/media/partners/steam.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "5aeb581b-0f0d-4da0-aff9-aeeb45db1da6",
@@ -399,9 +399,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/partners/rewarded.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/rewarded.jpg",
       "localPath": "sites/andrewsuk/media/partners/rewarded.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "b771fb97-5005-4a0b-b797-9bbf5b106272",
@@ -411,9 +411,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/partners/beek.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/beek.jpg",
       "localPath": "sites/andrewsuk/media/partners/beek.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "4b61429c-079c-409d-8ed1-630f17e082f7",
@@ -423,9 +423,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/partners/newsstand.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/newsstand.jpg",
       "localPath": "sites/andrewsuk/media/partners/newsstand.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "903ea1ad-28de-49d4-bdd5-31e9b7696ef6",
@@ -435,9 +435,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/partners/apple-tv.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/apple-tv.jpg",
       "localPath": "sites/andrewsuk/media/partners/apple-tv.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "3f3cedbb-fc21-4648-b273-4c0916359fbd",
@@ -447,9 +447,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/partners/waitrose.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/waitrose.jpg",
       "localPath": "sites/andrewsuk/media/partners/waitrose.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "46dbf46c-f429-4218-9a2f-cbedc011bbde",
@@ -459,9 +459,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/partners/tubi.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/tubi.jpg",
       "localPath": "sites/andrewsuk/media/partners/tubi.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "eb19c021-570e-45c1-b945-436f57255648",
@@ -471,9 +471,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/partners/zebralution.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/zebralution.jpg",
       "localPath": "sites/andrewsuk/media/partners/zebralution.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "440180c6-81ff-4c0b-8c67-d373cc6f2c5c",
@@ -483,9 +483,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/partners/ebay.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/ebay.jpg",
       "localPath": "sites/andrewsuk/media/partners/ebay.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "41d5d01e-a635-4e48-889c-46e6dff957d8",
@@ -495,9 +495,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/svg+xml",
-      "url": "/media/partners/sony.svg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/sony.svg",
       "localPath": "sites/andrewsuk/media/partners/sony.svg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "50f0f832-7022-466c-9f84-77aea3cfae06",
@@ -507,9 +507,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/partners/ott-studio.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/ott-studio.jpg",
       "localPath": "sites/andrewsuk/media/partners/ott-studio.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "1f776e99-3b04-4858-886f-e595dd0dce0d",
@@ -519,9 +519,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/partners/nextory.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/nextory.jpg",
       "localPath": "sites/andrewsuk/media/partners/nextory.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "ea7a1a62-ef89-46c0-aff2-017340fa603e",
@@ -531,9 +531,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/partners/exposure.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/exposure.jpg",
       "localPath": "sites/andrewsuk/media/partners/exposure.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "41641655-6b0f-45c0-b206-f4b781d0cc24",
@@ -543,9 +543,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/partners/youtube.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/youtube.jpg",
       "localPath": "sites/andrewsuk/media/partners/youtube.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "7febf6a4-e8a3-460e-b45c-c98e7933c9b6",
@@ -555,9 +555,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/partners/ubook.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/ubook.jpg",
       "localPath": "sites/andrewsuk/media/partners/ubook.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "c84fefd1-02fb-4a0b-982c-078b82657afc",
@@ -567,9 +567,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/partners/prime-video.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/prime-video.jpg",
       "localPath": "sites/andrewsuk/media/partners/prime-video.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "e669d2cc-cf32-4f02-a78a-998ccdf34bd2",
@@ -579,9 +579,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/partners/scribd.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/scribd.jpg",
       "localPath": "sites/andrewsuk/media/partners/scribd.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "37fb3737-29ba-4124-adc7-021e357e8200",
@@ -591,9 +591,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/partners/leamos.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/leamos.jpg",
       "localPath": "sites/andrewsuk/media/partners/leamos.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "708a3d4c-45b8-4a9f-85be-6bc15aacd84a",
@@ -603,9 +603,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/partners/believe.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/believe.jpg",
       "localPath": "sites/andrewsuk/media/partners/believe.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "43a9c994-befc-4cdb-ab35-adcba99dba10",
@@ -615,9 +615,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/partners/teepublic.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/teepublic.jpg",
       "localPath": "sites/andrewsuk/media/partners/teepublic.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "ea2e7cff-b7ae-4950-9775-eb65d3dee3de",
@@ -627,9 +627,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/partners/amazon.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/amazon.jpg",
       "localPath": "sites/andrewsuk/media/partners/amazon.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "ab58829a-3009-4a29-92c2-608777e69fe0",
@@ -639,9 +639,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/partners/redbubble.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/redbubble.jpg",
       "localPath": "sites/andrewsuk/media/partners/redbubble.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "968ff319-ac0e-43d9-9cb7-39a849e438ae",
@@ -651,9 +651,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/partners/antstream.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/antstream.jpg",
       "localPath": "sites/andrewsuk/media/partners/antstream.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "ac1b3885-190e-48ed-b2f9-474a4adc8a9a",
@@ -663,9 +663,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/partners/wh-smith.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/wh-smith.jpg",
       "localPath": "sites/andrewsuk/media/partners/wh-smith.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "ebc20837-4589-4417-bcb6-714f96794fe7",
@@ -675,9 +675,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/partners/findaway-voices.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/findaway-voices.jpg",
       "localPath": "sites/andrewsuk/media/partners/findaway-voices.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "797f9473-dde2-4a37-845a-5452ff88bda2",
@@ -687,9 +687,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/partners/storytel.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/storytel.jpg",
       "localPath": "sites/andrewsuk/media/partners/storytel.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "083ea76c-c659-4363-bd03-150dcfa29c6f",
@@ -699,9 +699,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/jpeg",
-      "url": "/media/partners/kobo.jpg",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/partners/kobo.jpg",
       "localPath": "sites/andrewsuk/media/partners/kobo.jpg",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "43bec581-986c-4bce-8f19-6163f2d70447",
@@ -711,9 +711,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/png",
-      "url": "/media/book.png",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/book.png",
       "localPath": "sites/andrewsuk/media/book.png",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "aefe4e4b-827c-4f46-b5e0-221640c0f221",
@@ -723,9 +723,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/png",
-      "url": "/media/favicon.png",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/favicon.png",
       "localPath": "sites/andrewsuk/media/favicon.png",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "5530f1c3-8f83-4bb2-9c44-a90d9e8a5141",
@@ -735,9 +735,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/png",
-      "url": "/media/logo.png",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/logo.png",
       "localPath": "sites/andrewsuk/media/logo.png",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "dfd92b53-be8a-43b2-9469-e4806db57080",
@@ -747,9 +747,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/png",
-      "url": "/media/favicons/favicon-16x16.png",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/favicons/favicon-16x16.png",
       "localPath": "sites/andrewsuk/media/favicons/favicon-16x16.png",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "0a797bc7-e981-44af-b154-18697fb2c24b",
@@ -759,9 +759,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/png",
-      "url": "/media/favicons/favicon-32x32.png",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/favicons/favicon-32x32.png",
       "localPath": "sites/andrewsuk/media/favicons/favicon-32x32.png",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "6ddb8c18-0000-4714-ade7-664d7da33945",
@@ -771,9 +771,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/png",
-      "url": "/media/favicons/apple-touch-icon.png",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/favicons/apple-touch-icon.png",
       "localPath": "sites/andrewsuk/media/favicons/apple-touch-icon.png",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "36a86f0b-c820-4106-b904-072b9ad1ab76",
@@ -783,9 +783,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/png",
-      "url": "/media/favicons/android-chrome-192x192.png",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/favicons/android-chrome-192x192.png",
       "localPath": "sites/andrewsuk/media/favicons/android-chrome-192x192.png",
-      "storage": "local"
+      "storage": "s3"
     },
     {
       "id": "e36f8427-1111-4772-b1a5-f6b897d3470c",
@@ -795,9 +795,9 @@
       "tags": [],
       "collections": [],
       "mime": "image/png",
-      "url": "/media/favicons/android-chrome-512x512.png",
+      "url": "https://greemo-media.s3.eu-west-2.amazonaws.com/andrewsuk/media/favicons/android-chrome-512x512.png",
       "localPath": "sites/andrewsuk/media/favicons/android-chrome-512x512.png",
-      "storage": "local"
+      "storage": "s3"
     }
   ]
 }

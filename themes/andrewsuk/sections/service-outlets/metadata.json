@@ -22,7 +22,11 @@
       "canLinkDataset": true,
       "component": "outlet",
       "fields": [
-        { "name": "name", "type": "string", "label": "Name" }
+        {
+          "name": "name",
+          "type": "string",
+          "label": "Name"
+        }
       ]
     },
     {

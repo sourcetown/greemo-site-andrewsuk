@@ -14,9 +14,21 @@
       "canLinkDataset": true,
       "component": "email",
       "fields": [
-        { "name": "label", "type": "string", "label": "Label" },
-        { "name": "address", "type": "string", "label": "Address" },
-        { "name": "note", "type": "string", "label": "Note" }
+        {
+          "name": "label",
+          "type": "string",
+          "label": "Label"
+        },
+        {
+          "name": "address",
+          "type": "string",
+          "label": "Address"
+        },
+        {
+          "name": "note",
+          "type": "string",
+          "label": "Note"
+        }
       ]
     },
     {

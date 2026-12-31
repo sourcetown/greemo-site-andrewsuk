@@ -46,9 +46,21 @@
       "canLinkDataset": true,
       "component": "milestone",
       "fields": [
-        { "name": "when", "type": "string", "label": "When" },
-        { "name": "title", "type": "string", "label": "Title" },
-        { "name": "text", "type": "long", "label": "Text" }
+        {
+          "name": "when",
+          "type": "string",
+          "label": "When"
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "label": "Title"
+        },
+        {
+          "name": "text",
+          "type": "long",
+          "label": "Text"
+        }
       ]
     },
     {
